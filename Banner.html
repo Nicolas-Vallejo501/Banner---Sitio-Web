@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banner</title>
+    <link rel="stylesheet" href="Banner.css">
+</head>
+<header>
+    <div class="background">
+
+        <!-- Banner -->
+        <div class="interior">
+            <a href="#" class="logo">
+                <img src="IMG" alt="Logo">
+            </a>
+            <nav class="navegacion">
+                <ul>
+                    <li><a href="#">Inicio 🔄</a></li>
+                    <li><a href="#contacto">Contacto 📴</a></li>
+                    <li><a href="./Registro.html">Regístrate ✅</a></li>
+                    <li><a href="#ofertas">Ofertas 🏷️</a></li>
+                    <li class="submenu">
+                        <a href="#">Destinos 🗺️</a>
+                        <ul class="hijos">
+                            <li><a href="#">Ciudades 🌆</a></li>
+                            <li><a href="#">Bosques 🌳</a></li>
+                            <li><a href="#">Playas 🏖️</a></li>
+                            <li><a href="#">Senderos 🍂</a></li>
+                            <li><a href="#">Montañas ⛰️</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+            
+            
+            <div class="menu-hamburguesa" onclick="toggleMenu()">
+                <img src="IMG" alt="Menú" class="icono-hamburguesa">
+            </div>
+        </div>
+
+        <!-- Menú desplegable (hamburguesa) -->
+        <div id="menuDesplegable" class="menu-desplegable">
+            <a href="#">Preguntas Frecuentes:</a>
+            <a href="#">Soporte:</a>
+            <a href="#">Guías Turísticos:</a>
+            <a href="#">Redes Sociales:</a>
+        </div>
+
+
+        <!-- Contenedor de texto en banner -->
+        <div class="cont-info">
+            <h1>T i t u l o </h1>
+            <p>E s l o g a n </p>
+
+            <!-- Botones de banner -->
+            <div class="botones">
+                <button class="line">B O T  O N  - 1</button>
+                <button class="line reserva-aventura">B O T O N - 2</button>
+            </div>
+        </div>
+    </div>
+</header>
+<body>
+    <script src="Banner.js"></script>
+</body>
+</html>

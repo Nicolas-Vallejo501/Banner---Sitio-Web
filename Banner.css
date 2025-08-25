@@ -1,0 +1,230 @@
+@import url('https://fonts.googleapis.com/css2?family=Figtree:wght@300;900&family=Rock+Salt&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    font-family: "Figtree", sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #e8e9e0;
+}
+
+/* Header */
+
+header {
+    width: 100%;
+    height: 80vh;
+    position: relative;
+    background-image: url('./Banner.png');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+/* Filtro verde */
+
+header::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(67, 160, 71, 0.6);
+    z-index: 1; 
+}
+
+/* Navbar */
+
+.background .interior {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 15px 20px;
+    position: relative; 
+    z-index: 2;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+/* Logo */
+
+.logo img {
+    height: 50px;
+    transition: transform 0.3s;
+    margin-bottom: 5px;
+}
+
+.logo img:hover {
+    transform: scale(1.1);
+}
+
+/* Navegación */
+
+.navegacion ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    align-items: center;
+}
+
+.navegacion ul li {
+    margin-bottom: 10px;
+}
+
+.navegacion ul li a {
+    color: white;
+    text-transform: uppercase;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.navegacion ul li a:hover {
+    color: #204F3C;
+}
+
+/* Submenú */
+
+.navegacion .submenu {
+    position: relative;
+}
+
+.navegacion .submenu .hijos {
+    display: none;
+    background: rgba(0, 0, 0, 0.8);
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 140px;
+    z-index: 2;
+}
+
+.navegacion .submenu:hover .hijos {
+    display: block;
+}
+
+.navegacion .submenu .hijos li a {
+    display: block;
+    padding: 10px;
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.navegacion .submenu .hijos li a:hover {
+    color: #A3C267;
+}
+
+
+/* Menú hamburguesa */ 
+
+.menu-hamburguesa { 
+    cursor: pointer; 
+}
+
+.icono-hamburguesa { 
+    height: 30px; 
+    filter: invert(1); 
+}
+
+/* Menú desplegable */ 
+
+.menu-desplegable { 
+    display: none; 
+    position: absolute; 
+    top: 60px; 
+    right: 20px; 
+    background: rgba(0, 0, 0, 0.8); 
+    padding: 10px; 
+    z-index: 100; 
+    border-radius: 5px; 
+}
+
+.menu-desplegable a { 
+    color: white; 
+    text-transform: uppercase; 
+    font-size: 13px; 
+    font-weight: bold; 
+    padding: 10px 15px; 
+    display: block; 
+}
+
+.menu-desplegable a:hover { 
+    color: #A3C267; 
+}
+
+
+/* Contenedor de texto en el fondo */
+
+.cont-info {
+    position: absolute;
+    top: 55%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    z-index: 1;
+    color: white;
+    padding: 20px;
+    width: 100%;
+}
+
+.cont-info p {
+    margin-top: 1%;
+}
+
+/* Botones */
+
+button {
+    margin: 2%;
+    cursor: pointer;
+    border: 2px solid white;
+    padding: 16px 32px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 12px;
+    transition: transform 0.2s ease-in-out;
+    position: relative;
+    background: transparent;
+    color: white;
+}
+
+/* Efecto de desenfoque en hover */
+
+button::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 12px;
+    z-index: -1;
+    filter: blur(4px);
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+}
+
+button:hover::before {
+    opacity: 1;
+}
+
+/* Botón con contorno */
+
+button.line:hover {
+    color: #113318;
+    border-color: #113318;
+}
+
+/* Botón específico "Reserva tu Aventura" */
+
+button.reserva-aventura:hover {
+    color: #113318;
+    border-color: #113318;
+}
